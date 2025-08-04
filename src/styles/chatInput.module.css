@@ -1,0 +1,25 @@
+.form{
+
+    bottom: 30px;
+    margin-top: 60px;
+    padding: 4px 15px 4px 25px;
+    display: flex;
+    border: 2px solid #757575;
+    border-radius: 10px;
+    justify-content: space-between ;
+    gap: 20px;
+    width: 1100px;
+
+
+
+
+}
+.input{
+    background-color: transparent;
+    color: grey;
+    font-size: 28px;
+    min-width: 700px
+
+
+
+}

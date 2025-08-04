@@ -1,0 +1,15 @@
+.chatRow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: rgba(68, 68, 68, 0.7);
+    cursor: pointer;
+    color: white;
+    padding: 0.8rem;
+    border-radius: 15px;
+    transition: all ease-in-out 0.5s;
+}
+.chatRow:hover {
+    background-color: rgba(94, 94, 94, 0.7);
+}
